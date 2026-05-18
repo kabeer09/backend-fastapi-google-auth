@@ -1,0 +1,10 @@
+pycache/
+*.pyc
+.env
+.venv/
+venv/
+*.db
+*.sqlite3
+docker-compose.override.yml
+.idea/
+.vscode/
